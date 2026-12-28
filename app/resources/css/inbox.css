@@ -1,0 +1,226 @@
+.noticeBell {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    flex: none;
+    color: var(--ink);
+    background: var(--pale);
+    border-radius: 50%;
+}
+.noticeBell strong {
+    position: absolute;
+    top: -6px;
+    right: -5px;
+    background: var(--blue);
+    color: white;
+    border-radius: 15px;
+    padding: 2px 5px;
+    font-size: 11px;
+}
+.noticePage header .brand, .reports header:has(.noticeBell) .brand {
+    margin-inline-end: auto;
+}
+.noticePage .line {
+    border: 0;
+    padding: 0;
+    margin: 0;
+}
+.noticePage > header {
+    justify-content: space-between;
+}
+.noticePage header .brand small {
+    margin: 0;
+}
+.noticeBody {
+    max-width: 1060px;
+    margin: auto;
+    padding: 32px 4% 80px;
+}
+.noticeHero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 24px 0;
+    color: white;
+    padding: 32px 5%;
+    border-radius: 22px;
+    background:
+        repeating-radial-gradient(
+            circle at 50% 180%,
+            transparent 0 14px,
+            #ffffff12 15px 16px
+        ),
+        linear-gradient(115deg, #112a33, #103570 44%, #0f60ff);
+}
+.noticeHero p {
+    color: #d5e5ff;
+    margin-top: 7px;
+    font-size: 14px;
+}
+.noticeHero > div + div {
+    text-align: center;
+    font-size: 14px;
+    flex: none;
+}
+.noticeHero strong {
+    display: block;
+    font: 500 42px G;
+}
+.noticeGrid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+.noticeBox {
+    background: white;
+    border: 1px solid var(--line);
+    padding: 24px;
+    border-radius: 20px;
+}
+.noticeTabs,
+.prefs h2,
+.noticeTimes,
+.prefs > label,
+.noticeItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.noticeTabs {
+    background: #f3f6fc;
+    border-radius: 12px;
+    padding: 4px;
+    gap: 2px;
+}
+.noticeTabs button {
+    color: var(--muted);
+    padding: 7px 12px;
+}
+.noticeTabs button[aria-pressed="true"] {
+    background: white;
+    color: var(--blue);
+    box-shadow: 0 2px 6px #112a3312;
+}
+.readAll {
+    margin: 20px 0 0 auto;
+    margin-inline-start: auto;
+    margin-inline-end: 0;
+}
+.noticeItem {
+    margin-top: 16px;
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+    align-items: flex-start;
+}
+.noticeItem > span,
+.noticeEmpty svg {
+    border-radius: 15px;
+    padding: 13px;
+    background: var(--pale);
+    color: var(--blue);
+}
+.noticeItem.help > span {
+    background: #ff69de36;
+    color: #81206c;
+}
+.noticeItem > div {
+    flex: 1;
+}
+.noticeItem code {
+    margin: 5px 0 12px;
+    text-align: start;
+    width: fit-content;
+}
+.noticeItem .line {
+    font-size: 14px;
+}
+.noticeItem.seen > span {
+    background: #f3f6fc;
+    color: var(--muted);
+}
+.noticeItem.seen b {
+    font-weight: 400;
+}
+.noticeEmpty {
+    text-align: center;
+    padding: 48px 0;
+}
+.noticeEmpty svg:not(.brand svg) {
+    width: 54px;
+    height: 54px;
+    margin: 0 auto 18px;
+}
+.prefs {
+    display: grid;
+    gap: 16px;
+}
+.prefs > label {
+    justify-content: space-between;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    cursor: pointer;
+}
+.prefs input[type="checkbox"] {
+    appearance: none;
+    width: 44px;
+    height: 24px;
+    border-radius: 20px;
+    background: #657989;
+    padding: 3px;
+    cursor: pointer;
+}
+.prefs input[type="checkbox"]:before {
+    display: block;
+    content: "";
+    background: white;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+}
+.prefs input:checked {
+    background: var(--blue);
+}
+.prefs input:checked:before {
+    margin-inline-start: auto;
+}
+.noticeTimes label {
+    flex: 1;
+    min-width: 0;
+}
+.noticeTimes input {
+    width: 100%;
+    border: 1px solid var(--line);
+    padding: 8px;
+    border-radius: 10px;
+}
+@media (max-width: 780px) {
+    .noticeGrid {
+        grid-template-columns: 1fr;
+    }
+    .noticeBox {
+        padding: 16px;
+    }
+    .noticeHero {
+        padding: 22px 16px;
+    }
+    .noticePage header,
+    .reports header,
+    header:has(.noticeBell) {
+        gap: 6px;
+        flex-wrap: wrap;
+    }
+    .noticePage .brand small,
+    .reports header:has(.noticeBell) .brand small {
+        display: none;
+    }
+    .noticeBody {
+        padding-top: 20px;
+    }
+    .noticeTabs button {
+        padding: 7px 9px;
+    }
+}

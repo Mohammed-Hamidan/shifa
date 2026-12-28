@@ -1,0 +1,192 @@
+.access {
+    width: 100%;
+    max-width: 430px;
+}
+.login section > div:has(.access) {
+    width: 100%;
+}
+.options {
+    display: flex;
+    margin: 20px 0;
+    background: #edf3ff;
+    border-radius: 13px;
+    padding: 5px;
+    gap: 4px;
+}
+.options button {
+    padding: 9px 6px;
+    color: #486074;
+    flex: 1;
+    justify-content: center;
+    font-size: 13px;
+}
+.options button[aria-pressed="true"] {
+    background: white;
+    color: #0f60ff;
+    box-shadow: 0 2px 5px #112a3314;
+}
+.access label,
+.dirform label {
+    min-width: 0;
+    font-size: 14px;
+}
+.access input,
+.access select,
+.dirform input,
+.dirform select {
+    width: 100%;
+    background: white;
+}
+.access form {
+    gap: 14px;
+}
+.switch {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    font: 600 13px G;
+    background: #edf3ff;
+    padding: 9px;
+    border-radius: 10px;
+}
+.directory nav button {
+    display: flex;
+    color: #dae8fa;
+    padding: 13px 14px;
+    font-size: 15px;
+    text-align: start;
+}
+.directory nav button:hover {
+    background: #ffffff20;
+}
+.directory nav button.active {
+    background: #0f60ff;
+    color: white;
+}
+.directory .line {
+    min-height: 60px;
+    overflow-wrap: anywhere;
+    padding: 12px 0;
+}
+.directory p,
+.chooser p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+.directory .actions {
+    flex-wrap: wrap;
+}
+.directory aside {
+    overflow: auto;
+}
+.dirform {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: end;
+    margin-top: 18px;
+}
+.dirform button {
+    height: 45px;
+}
+.notice {
+    background: #e0f7f1;
+    border-color: #ace3cf;
+    overflow-wrap: anywhere;
+}
+.notice code {
+    user-select: all;
+    font-size: 17px;
+    color: #112a33;
+}
+.chooser {
+    display: grid;
+    place-items: center;
+    min-height: 100dvh;
+    padding: 18px;
+    background:
+        radial-gradient(ellipse at 10% 90%, #e1d6ff, transparent 45%),
+        linear-gradient(135deg, #f4f7fc, #c9e0ff);
+}
+.chooser section {
+    width: min(100%, 570px);
+    padding: clamp(18px, 4vw, 40px);
+}
+.chooser h1 {
+    margin-top: 35px;
+    font-size: 30px;
+}
+.choice {
+    display: flex;
+    text-align: start;
+    width: 100%;
+    padding: 18px;
+    border: 1px solid #dee7f6;
+    margin-top: 15px;
+    gap: 16px;
+    font-size: 17px;
+}
+.choice:hover {
+    background: #edf3ff;
+}
+.choice svg:last-child {
+    margin-inline-start: auto;
+}
+.choice small {
+    display: block;
+    margin-top: 4px;
+    font-weight: 400;
+}
+@media (max-width: 980px) {
+    .dirform {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width: 760px) {
+    header {
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+    header small {
+        font-size: 11px;
+    }
+    .switch {
+        font-size: 11px;
+        padding: 7px;
+    }
+    .directory nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .directory nav button {
+        padding: 9px 10px;
+        font-size: 13px;
+        gap: 5px;
+    }
+    .directory .content {
+        width: 100vw;
+    }
+    .directory section {
+        padding: 15px;
+    }
+    .directory .line {
+        gap: 12px;
+    }
+    .directory .actions {
+        gap: 10px;
+    }
+    .directory header small {
+        max-width: 40%;
+    }
+    .dirform {
+        grid-template-columns: 1fr;
+    }
+    .chooser .brand small {
+        display: none;
+    }
+    .login section {
+        padding-top: 24px;
+    }
+    .login {
+        grid-template-rows: 19vh 1fr;
+    }
+}

@@ -1,0 +1,100 @@
+.rxStat {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 12px;
+    background: white;
+    border: 1px solid var(--line);
+    padding: 20px;
+    border-radius: 18px;
+    align-items: center;
+    color: var(--ink);
+}
+.rxStat strong {
+    grid-column: 1/-1;
+    font: 500 36px G;
+}
+.rxStat:first-child {
+    background: #0f60ff;
+    color: white;
+}
+.rx .rxStat svg {
+    color: inherit;
+}
+.rxList .rxScript:only-of-type {
+    grid-column: 1/-1;
+}
+.rxStat:nth-child(3) {
+    background: #f5eaff;
+}
+.rxStat:nth-child(4) {
+    background: #112a33;
+    color: white;
+}
+.rx .medTabs a {
+    flex: none;
+    padding: 10px 14px;
+    border-radius: 12px;
+    color: var(--muted);
+}
+.rx .medTabs a.rxActive {
+    background: var(--ink);
+    color: white;
+}
+.rxPlan {
+    display: grid;
+    gap: 10px;
+    padding: 16px;
+    border-radius: 12px;
+    background: var(--pale);
+}
+.rxList,
+.rxFields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+}
+.rxRow {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 0;
+}
+.rxRow + .rxRow {
+    border-top: 1px solid var(--line);
+}
+.rxRow strong {
+    font-size: 19px;
+}
+.rxEmpty {
+    padding: 28px;
+    text-align: center;
+    grid-column: 1/-1;
+}
+.rxEmpty:not(:only-child) {
+    display: none;
+}
+.rx .medTabs {
+    max-width: 100%;
+}
+.rxEntry {
+    border-color: #b2ccff;
+}
+@media (max-width: 900px) {
+    .rxRow {
+        grid-template-columns: 1fr 1fr;
+    }
+    .rxList,
+    .rxFields {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .rxStat {
+        padding: 14px;
+        font-size: 14px;
+    }
+    .rx .medTabs a {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+}

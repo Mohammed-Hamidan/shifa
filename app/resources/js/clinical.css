@@ -1,0 +1,266 @@
+@media (max-width: 760px) {
+    aside nav.officer-nav {
+        display: flex;
+        gap: 4px;
+        overflow-x: auto;
+        justify-content: space-between;
+    }
+    aside nav.officer-nav a {
+        flex: 1;
+        flex-direction: column;
+        gap: 4px;
+        justify-content: flex-start;
+        padding: 8px 4px;
+        font-size: 12px;
+        text-align: center;
+    }
+    .med .medTabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 3px;
+    }
+    .med .medTabs button {
+        flex: none;
+    }
+    main:has(.med) header small {
+        flex-basis: 100%;
+    }
+}
+.med,
+.medStack,
+.medPanel,
+.medForm,
+.medForm label {
+    display: grid;
+    gap: 16px;
+    min-width: 0;
+    align-content: start;
+}
+.med {
+    grid-template-columns: minmax(0, 1fr);
+    overflow-wrap: anywhere;
+}
+.medPanel {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 22px;
+    grid-template-columns: minmax(0, 1fr);
+}
+.med p {
+    white-space: pre-wrap;
+}
+.medBack,
+.medPanel h2,
+.medHero,
+.medTabs,
+.medSteps {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.medHero {
+    background:
+        radial-gradient(ellipse at 70% 120%, #0f60ff80, transparent 50%),
+        linear-gradient(125deg, #112a33, #103778 70%, #0f60ff);
+    color: white;
+    border-radius: 20px;
+    padding: 26px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.medHero svg:not(.brand svg) {
+    width: 52px;
+    height: 52px;
+    background: #ffffff1a;
+    border: 1px solid #ffffff40;
+    padding: 12px;
+    border-radius: 16px;
+}
+.medHero code {
+    color: #d4e4ff;
+}
+.medHero h2 {
+    font-size: 25px;
+}
+.medHero > :last-child {
+    margin-inline-start: auto;
+}
+.medGrid,
+.medStats,
+.medSearch,
+.medOrder {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    align-items: start;
+}
+.medStats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.medStats button {
+    background: white;
+    padding: 20px;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 12px;
+    text-align: start;
+}
+.medStats svg {
+    color: var(--blue);
+}
+.medStats strong {
+    font: 500 36px G;
+    grid-column: 1/-1;
+}
+.medStats button[aria-pressed="true"] {
+    background: var(--blue);
+    color: white;
+}
+.medStats button[aria-pressed="true"] svg {
+    color: white;
+}
+.medSearch {
+    grid-template-columns: 2fr 1fr;
+}
+.med input,
+.med select,
+.med textarea {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+}
+.med textarea {
+    border: 1px solid #cddae7;
+    border-radius: 12px;
+    padding: 12px;
+    min-height: 90px;
+    resize: vertical;
+    font-weight: 400;
+}
+.medForm label {
+    gap: 6px;
+    font-weight: 600;
+}
+.medOrder {
+    grid-template-columns: 1.3fr 1fr 1fr auto;
+    padding: 18px 5px;
+    align-items: center;
+    color: var(--ink);
+    border-top: 1px solid var(--line);
+}
+.medOrder:hover {
+    background: #f4f7fc;
+}
+.medOrder p {
+    grid-column: 1/-1;
+    font-weight: 400;
+}
+.medTag {
+    background: var(--pale);
+    border-radius: 30px;
+    color: #164ca6;
+    font-size: 13px;
+    padding: 6px 12px;
+    width: fit-content;
+}
+.medTag.submitted {
+    background: #ebddff;
+    color: #56258c;
+}
+.medTag.returned,
+.med [role="alert"] {
+    background: #ffe4fa;
+    color: #742565;
+    padding: 12px;
+}
+.medTag.verified {
+    background: #daf4f0;
+    color: #105d57;
+}
+.medTabs,
+.medSteps {
+    flex-wrap: wrap;
+}
+.medTabs button {
+    padding: 10px 16px;
+    color: var(--muted);
+}
+.medTabs button[aria-pressed="true"] {
+    background: #112a33;
+    color: white;
+}
+.medSteps span {
+    flex: 1;
+    font-size: 13px;
+    padding-top: 8px;
+    border-top: 4px solid var(--line);
+    color: var(--muted);
+}
+.medSteps .done {
+    border-color: var(--blue);
+    color: #0b56dc;
+}
+.medTrail {
+    max-height: 530px;
+    overflow: auto;
+    padding: 4px 12px;
+}
+.medTrail > div {
+    position: relative;
+    border-inline-start: 1px solid #b2ccff;
+    padding: 0 18px 22px;
+}
+.medTrail > div:before {
+    content: "";
+    position: absolute;
+    inset-inline-start: -5px;
+    top: 6px;
+    background: #0f60ff;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+.medTrail code {
+    width: fit-content;
+    margin: 6px 0;
+}
+.med [data-specimen] {
+    font-size: 20px;
+    color: var(--blue);
+    letter-spacing: 1px;
+}
+@media (max-width: 1040px) {
+    .medGrid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .medStats,
+    .medOrder {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .medStats button,
+    .medPanel {
+        padding: 16px;
+    }
+    .medTabs button {
+        padding: 8px;
+    }
+    .medSearch {
+        grid-template-columns: 1fr;
+    }
+    .medStats {
+        gap: 10px;
+    }
+}
+@media (max-width: 760px) {
+    aside nav.officer-nav:has(a:nth-child(7)) {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+aside:has(.officer-nav) {
+    overflow-y: auto;
+}
